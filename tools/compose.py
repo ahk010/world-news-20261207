@@ -102,8 +102,6 @@ SOURCES = 'SOURCES: AP · Reuters · NYT · BBC · Al Jazeera · Anadolu · CNBC
 DATECHECK = 'DATE CHECK: Monday, 7 December 2026 — every story dated 5-7 December 2026 (UTC)'
 
 _font_cache = {}
-
-
 def font(path, size):
     key = (path, size)
     if key not in _font_cache:
@@ -188,8 +186,6 @@ def header(d):
     d.text(((W - tw(d, SUBTITLE, f_sub)) / 2, 82), SUBTITLE, font=f_sub, fill=GREY)
     d.rectangle((18, 99, W - 18, 100), fill=ORANGE)
     d.rectangle((18, 102, W - 18, 102), fill=RULE)
-
-
 def lead(d, canvas):
     x0, y0 = 18, 108
     iw, ih = 400, 194
@@ -289,3 +285,5 @@ def compose():
 
 if __name__ == '__main__':
     compose()
+
+

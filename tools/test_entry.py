@@ -38,7 +38,7 @@ def main():
     print('sha256', first)
     print('size', size, 'bytes', '| dims', im.size)
     for name, ok in checks:
-        print(('PASS ' if ok else 'FAIL ') + name)
+        print(("PASS " if ok else "FAIL ") + name)
     return 0 if all(ok for _, ok in checks) else 1
 
 
